@@ -1,0 +1,5 @@
+{
+  "name": "Cosmos - 3D Solar System Simulation",
+  "description": "A highly realistic, interactive 3D simulation of the Solar System built with React Three Fiber, featuring planetary orbits, an asteroid belt, and atmospheric effects.",
+  "requestFramePermissions": []
+}
